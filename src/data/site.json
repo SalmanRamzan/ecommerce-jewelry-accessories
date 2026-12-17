@@ -18,37 +18,37 @@
     {
       "name": "Rings",
       "slug": "rings",
-      "image": "/media/category-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "Explore our rings edit."
     },
     {
       "name": "Necklaces",
       "slug": "necklaces",
-      "image": "/media/category-1.svg",
+      "image": "/media/edit-1.webp",
       "description": "Explore our necklaces edit."
     },
     {
       "name": "Earrings",
       "slug": "earrings",
-      "image": "/media/category-2.svg",
+      "image": "/media/edit-2.webp",
       "description": "Explore our earrings edit."
     },
     {
       "name": "Bracelets",
       "slug": "bracelets",
-      "image": "/media/category-3.svg",
+      "image": "/media/edit-3.webp",
       "description": "Explore our bracelets edit."
     },
     {
       "name": "Watches",
       "slug": "watches",
-      "image": "/media/category-4.svg",
+      "image": "/media/edit-4.webp",
       "description": "Explore our watches edit."
     },
     {
       "name": "Gifts",
       "slug": "gifts",
-      "image": "/media/category-5.svg",
+      "image": "/media/edit-5.webp",
       "description": "Explore our gifts edit."
     }
   ],
@@ -60,7 +60,7 @@
       "price": 78,
       "oldPrice": 94,
       "badge": "Best seller",
-      "image": "/media/product-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered sculpted band for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -75,7 +75,7 @@
       "price": 124,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-1.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered fine signet ring for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -90,7 +90,7 @@
       "price": 98,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-2.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered arc pendant for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -105,7 +105,7 @@
       "price": 76,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-3.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered everyday chain for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -120,7 +120,7 @@
       "price": 59,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-4.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered halo studs for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -135,7 +135,7 @@
       "price": 86,
       "oldPrice": 103,
       "badge": "Best seller",
-      "image": "/media/product-5.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered drop hoops for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -150,7 +150,7 @@
       "price": 72,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-6.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered paperclip bracelet for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -165,7 +165,7 @@
       "price": 110,
       "oldPrice": null,
       "badge": "New",
-      "image": "/media/product-7.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered soft link cuff for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -180,7 +180,7 @@
       "price": 189,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-8.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered minimal watch for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -195,7 +195,7 @@
       "price": 169,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-9.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered classic leather watch for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -210,7 +210,7 @@
       "price": 34,
       "oldPrice": 41,
       "badge": "Best seller",
-      "image": "/media/product-10.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered keepsake box for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -225,7 +225,7 @@
       "price": 48,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-11.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered personal initial charm for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
